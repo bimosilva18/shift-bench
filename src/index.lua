@@ -1,0 +1,2 @@
+-- shift-bench — minimal Lua helper module
+-- Author: @bimosilva18
